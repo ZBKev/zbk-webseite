@@ -82,7 +82,7 @@ a:focus-visible{outline:3px solid var(--gold);outline-offset:2px;}
 .hero-figure{position:relative;border-radius:24px;overflow:hidden;aspect-ratio:4/5;background:var(--green-tint);border:1px solid var(--line);display:grid;place-items:center;text-align:center;box-shadow:0 26px 54px -28px rgba(226,115,12,.45);}
 .hero-figure img{width:100%;height:100%;object-fit:cover;}
 /* schwebende Kennzahl-Chip am Hero-Bild */
-.hero-chip{position:absolute;left:-18px;bottom:26px;display:flex;align-items:center;gap:.6rem;background:#fff;border-radius:16px;padding:.7rem .9rem;box-shadow:0 20px 44px -22px rgba(23,20,15,.55);}
+.hero-chip{position:absolute;left:16px;bottom:16px;display:flex;align-items:center;gap:.6rem;background:#fff;border-radius:16px;padding:.7rem .9rem;box-shadow:0 20px 44px -22px rgba(23,20,15,.55);}
 .hero-chip b{font-family:var(--serif);font-size:1.6rem;font-weight:700;color:var(--green);line-height:1;}
 .hero-chip span{font-size:.78rem;color:var(--ink-soft);line-height:1.2;}
 /* kleine Statistik-Reihe unter den Hero-Buttons */
